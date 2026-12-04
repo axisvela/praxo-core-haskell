@@ -7,11 +7,11 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Field | Value |
 | --- | --- |
 | Package | `praxo-core` |
-| Registry | [Hackage](https://hackage.haskell.org/package/praxo-core-0.11.0) |
-| Install | `cabal install --lib praxo-core-0.11.0` |
+| Registry | [Hackage](https://hackage.haskell.org/package/praxo-core-0.12.1) |
+| Install | `cabal install --lib praxo-core-0.12.1` |
 | Source version | `0.12.1` |
-| Published version | `0.11.0` |
-| Publication status | published 0.11.0 on Hackage; source tag haskell/v0.12.1 |
+| Published version | `0.12.1` |
+| Publication status | published 0.12.1 on Hackage; source tag haskell/v0.12.1 |
 | Canonical source tag | [`haskell/v0.12.1`](https://github.com/axisvela/praxo-core/tree/haskell/v0.12.1) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
@@ -34,7 +34,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 Install the published package:
 
 ```bash
-cabal install --lib praxo-core-0.11.0
+cabal install --lib praxo-core-0.12.1
 ```
 
 ```haskell
