@@ -12,7 +12,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Current version | `0.23.0` |
 | Registry publication | published |
 | Publication status | published 0.22.1 on Hackage; source tag haskell/v0.23.0; portable configuration |
-| Canonical source tag | [`haskell/v0.23.0`](https://github.com/axisvela/praxo-core/tree/haskell/v0.23.0) |
+| Canonical source tag | `haskell/v0.23.0` (staged, not created) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/haskell/ |

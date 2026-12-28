@@ -14,7 +14,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 当前源码版本 | `0.23.0` |
 | 注册表发布 | 已发布 |
 | 发布状态 | published 0.22.1 on Hackage; source tag haskell/v0.23.0; portable configuration |
-| 规范源码标签 | [`haskell/v0.23.0`](https://github.com/axisvela/praxo-core/tree/haskell/v0.23.0) |
+| 规范源码标签 | `haskell/v0.23.0`（暂存，尚未创建） |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/haskell/) / [English](https://axisvela.github.io/praxo-core/languages/haskell/) |
