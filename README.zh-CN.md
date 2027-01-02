@@ -40,7 +40,7 @@ cabal install --lib praxo-core
 | MCP client | native (transport seam) | `Praxo.Mcp`; caller supplies `McpTransport` |
 | Harmovela sink | native (transport seam) | `Praxo.Harmovela`; caller supplies transport |
 | OpenTelemetry sink | native (transport seam) | `Praxo.Otel` (`OtelSink`, `OtelMetrics`); caller supplies `OtelTransport` |
-| Subagent delegation | native (synchronous seam) | `Praxo.Delegation.subagentRun`; no asynchronous manager |
+| Subagent delegation | native (governed) | `Praxo.Contract04.Delegation.newDelegationManager` |
 | Retriever | native | `Praxo.Retriever.Document` and `Retriever` |
 
 ## 示例与教程
